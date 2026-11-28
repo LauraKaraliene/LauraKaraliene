@@ -1,53 +1,70 @@
-<h2> Hi, I'm Laura! 
- <p>Frontend Development Graduate | Industrial & Technical Background | Ålesund, Norway </p>
- 
-<br>
- <h2>🌱 About me:</h2>
 
- <p>
- - Frontend development graduate from Noroff School of Technology and Digital Media
- - 🛠 Planning to expand my skills with backend development in the future
- - Outside of technology, I enjoy nature, hiking and exploring new places.
- </p>
+<h1>Hi, I'm Laura! 👋</h1>
+
+<p>
+  Frontend Development Graduate | Industrial & Technical Background | Ålesund, Norway
+</p>
 
 <br>
- <h2>🌱 Currently exploring:</h2> 
- 
- <p>
-  - AI agents and AI-assisted software development.
-  - Workflow automation and practical applications of artificial intelligence.
-  - Data visualization and interactive dashboards.
- </p>
+
+<h2>🌱 About me:</h2>
+
+<ul>
+  <li>Frontend development graduate from Noroff School of Technology and Digital Media.</li>
+  <li>Professional background in the industrial sector, technical documentation and project coordination.</li>
+  <li>Planning to expand my skills in backend development.</li>
+  <li>Outside of technology, I enjoy nature, hiking and exploring new places.</li>
+</ul>
 
 <br>
- <h2>🌱 Source & Team Collaboration:</h2>
- 
- <h3>Musikk Forandrer Liv</h3>
- 
- <p>Contributed to a collaborative web development project for a Norwegian nonprofit organization during my studies at Noroff.
 
- - Six successfully merged pull requests.
- - Responsive design, UI improvements and visual consistency.
- - Collaboration with other developers using Git, GitHub, branches and pull requests.
+<h2>🌱 Currently exploring:</h2>
 
+<ul>
+  <li>AI agents and AI-assisted software development.</li>
+  <li>Workflow automation and practical applications of artificial intelligence.</li>
+  <li>Data visualization and interactive dashboards.</li>
+</ul>
+
+<br>
+
+<h2>🌱 Open Source & Team Collaboration:</h2>
+
+<h3>Musikk Forandrer Liv</h3>
+
+<p>
+  Contributed to a collaborative web development project for a Norwegian nonprofit organization during my studies at Noroff.
+</p>
+
+<ul>
+  <li>Six successfully merged pull requests.</li>
+  <li>Responsive design, UI improvements and visual consistency.</li>
+  <li>Collaboration with other developers using Git, GitHub, branches and pull requests.</li>
+</ul>
+
+<p>
   <a href="https://github.com/NoroffFEU/musikkforandrerliv.no">View project</a> |
-  <a href="https://github.com/NoroffFEU/musikkforandrerliv.no/pulls?q=is%3Apr+author%3ALauraKaraliene">View my contributions</a></p>
+  <a href="https://github.com/NoroffFEU/musikkforandrerliv.no/pulls?q=is%3Apr+author%3ALauraKaraliene">View my contributions</a>
+</p>
 
 <br>
+
 <h2>🌱 Socials:</h2>
 
 <p align="left">
- <a href="www.linkedin.com/in/laura-karaliene-31476657" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="alsiam"/>
- </a>
- <a href="https://instagram.com/alsiam_dev](https://www.instagram.com/LAURA_KARALIENE" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-fe4164?style=for-the-badge&logo=instagram&logoColor=white" alt="alsiam" />
- </a> 
- <a href="https://www.facebook.com/LAURA_KARALIENE" target="_blank">
-  <img src="https://img.shields.io/badge/Facebook-20BEFF?&style=for-the-badge&logo=facebook&logoColor=white" alt="alsiam"  />
-  </a> 
+  <a href="https://www.linkedin.com/in/laura-karaliene-31476657">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/LAURA_KARALIENE">
+    <img src="https://img.shields.io/badge/Instagram-fe4164?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://www.facebook.com/LAURA_KARALIENE">
+    <img src="https://img.shields.io/badge/Facebook-20BEFF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+  </a>
 </p>
-</br>
+
+<br>
+
 
 
 
