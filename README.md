@@ -11,8 +11,8 @@
 
 <ul>
   <li>Frontend development graduate from Noroff School of Technology and Digital Media.</li>
-  <li>Professional background in the industrial sector, technical documentation and project coordination.</li>
-  <li>Planning to expand my skills in backend development.</li>
+  <li>Before getting into web development, I spent more than a decade working in the industrial sector.</li>
+  <li>Always curious to learn new technologies and explore different areas of software development.</li>
   <li>Outside of technology, I enjoy nature, hiking and exploring new places.</li>
 </ul>
 
@@ -22,8 +22,8 @@
 
 <ul>
   <li>AI agents and AI-assisted software development.</li>
-  <li>Workflow automation and practical applications of artificial intelligence.</li>
-  <li>Data visualization and interactive dashboards.</li>
+  <li>How AI can help automate everyday tasks.</li>
+  <li>Experimenting with ideas for my first digital product.</li>
 </ul>
 
 <br>
