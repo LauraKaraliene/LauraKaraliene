@@ -1,13 +1,37 @@
-<h2>🌱 About me:</h2>
+<h2> Hi, I'm Laura! 
+ <p>Frontend Development Graduate | Industrial & Technical Background | Ålesund, Norway </p>
+ 
+<br>
+ <h2>🌱 About me:</h2>
 
-- 🎓 Front-End development student at Noroff School of Technology and Digital Media
-- 🛠 Planning to expand my skills with backend development in the future
-- 👀 Interested in nature, dogs, hiking, technology, and space
+ <p>
+ - Frontend development graduate from Noroff School of Technology and Digital Media
+ - 🛠 Planning to expand my skills with backend development in the future
+ - Outside of technology, I enjoy nature, hiking and exploring new places.
+ </p>
 
 <br>
- <h2>🌱 Currently working on:</h2> 
+ <h2>🌱 Currently exploring:</h2> 
  
-- My portfolio.
+ <p>
+  - AI agents and AI-assisted software development.
+  - Workflow automation and practical applications of artificial intelligence.
+  - Data visualization and interactive dashboards.
+ </p>
+
+<br>
+ <h2>🌱 Source & Team Collaboration:</h2>
+ 
+ <h3>Musikk Forandrer Liv</h3>
+ 
+ <p>Contributed to a collaborative web development project for a Norwegian nonprofit organization during my studies at Noroff.
+
+ - Six successfully merged pull requests.
+ - Responsive design, UI improvements and visual consistency.
+ - Collaboration with other developers using Git, GitHub, branches and pull requests.
+
+  <a href="https://github.com/NoroffFEU/musikkforandrerliv.no">View project</a> |
+  <a href="https://github.com/NoroffFEU/musikkforandrerliv.no/pulls?q=is%3Apr+author%3ALauraKaraliene">View my contributions</a></p>
 
 <br>
 <h2>🌱 Socials:</h2>
