@@ -22,7 +22,6 @@
 
 <ul>
   <li>AI agents and AI-assisted software development.</li>
-  <li>How AI can help automate everyday tasks.</li>
   <li>Experimenting with ideas for my first digital product.</li>
 </ul>
 
